@@ -1,0 +1,63 @@
+.main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 5rem;
+}
+
+.header {
+  margin-bottom: 2.5rem;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #f0ebe3;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #6b6560;
+  font-weight: 300;
+}
+
+.poolInfo {
+  font-size: 0.75rem;
+  color: #3a3a3a;
+  text-align: center;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.04em;
+}
+
+.refreshBtn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  background: transparent;
+  color: #c8a96e;
+  border: 1px solid rgba(200, 169, 110, 0.35);
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  letter-spacing: 0.02em;
+}
+
+.refreshBtn:hover {
+  background: rgba(200, 169, 110, 0.08);
+  border-color: #c8a96e;
+}
+
+.refreshBtn:active {
+  transform: scale(0.99);
+}
+
+.refreshBtn:disabled {
+  opacity: 0.35;
+  cursor: default;
+  transform: none;
+}

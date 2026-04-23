@@ -1,0 +1,13 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #0e0e0e;
+  color: #f0ebe3;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}

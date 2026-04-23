@@ -1,0 +1,73 @@
+.card {
+  background: #1a1a1a;
+  border: 1px solid #2e2e2e;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: default;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  animation: fadeUp 0.4s ease both;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #c8a96e;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+
+.imagePlaceholder {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #232323;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+}
+
+.body {
+  padding: 12px 14px 16px;
+}
+
+.name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #f0ebe3;
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.area {
+  font-size: 0.72rem;
+  color: #6b6560;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tag {
+  display: inline-block;
+  background: rgba(200, 169, 110, 0.13);
+  color: #c8a96e;
+  font-size: 0.68rem;
+  padding: 3px 9px;
+  border-radius: 20px;
+  margin-top: 7px;
+  letter-spacing: 0.04em;
+}

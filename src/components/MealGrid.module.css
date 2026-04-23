@@ -1,0 +1,65 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 1.5rem;
+  min-height: 280px;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #3a3a3a;
+  font-size: 0.9rem;
+  min-height: 200px;
+}
+
+.emptyHint {
+  font-size: 0.75rem;
+  color: #2e2e2e;
+}
+
+/* Skeleton */
+.skeleton {
+  background: #1a1a1a;
+  border: 1px solid #2e2e2e;
+  border-radius: 14px;
+  overflow: hidden;
+  animation: pulse 1.3s ease-in-out infinite;
+}
+
+.skeletonImg {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #262626;
+}
+
+.skeletonBody {
+  padding: 12px 14px;
+}
+
+.skeletonLine {
+  height: 11px;
+  background: #262626;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.skeletonLine.short {
+  width: 55%;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
